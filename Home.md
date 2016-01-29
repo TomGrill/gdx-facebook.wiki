@@ -9,3 +9,4 @@
 6. [Doing a Graph request](https://github.com/TomGrill/gdx-facebook/wiki/6.-Doing-a-Graph-request)
 7. [Game Requests](https://github.com/TomGrill/gdx-facebook/wiki/7.-Game-Requests) ***NEW***
 8. [Upgrade Guide](https://github.com/TomGrill/gdx-facebook/wiki/8.-Upgrade-Guide) ***NEW***
+9. [Using Proguard]
