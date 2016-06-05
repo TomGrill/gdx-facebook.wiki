@@ -1,0 +1,1 @@
+CLient-OAUTH Settings: URL with Port: like: http://localhost:8080/html/
