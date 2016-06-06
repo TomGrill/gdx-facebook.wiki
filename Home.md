@@ -10,3 +10,7 @@
 7. [Game Requests](https://github.com/TomGrill/gdx-facebook/wiki/7.-Game-Requests)
 8. [Upgrade Guide](https://github.com/TomGrill/gdx-facebook/wiki/8.-Upgrade-Guide)
 9. [Using Proguard](https://github.com/TomGrill/gdx-facebook/wiki/9.-Using Proguard)
+
+
+### Some notes for GWT
+GWT is currently experimental and uses the Facebook Debug Javascript SDK, which produces a lot of log output.
