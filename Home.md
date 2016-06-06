@@ -13,4 +13,4 @@
 
 
 ### Some notes for GWT
-GWT is currently experimental and uses the Facebook Debug Javascript SDK, which produces a lot of log output.
+GWT is currently experimental and uses the Facebook Debug Javascript SDK, which produces a lot of log output. Game Requests are not yet implemented.
