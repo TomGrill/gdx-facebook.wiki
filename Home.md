@@ -10,7 +10,7 @@
 7. [Game Requests](https://github.com/TomGrill/gdx-facebook/wiki/7.-Game-Requests)
 8. [Upgrade Guide](https://github.com/TomGrill/gdx-facebook/wiki/8.-Upgrade-Guide)
 9. [Using Proguard](https://github.com/TomGrill/gdx-facebook/wiki/9.-Using Proguard)
-10. [Support & Updates](https://github.com/TomGrill/gdx-facebook/wiki/9.-Using Proguard)
+10. [Support & Updates](https://github.com/TomGrill/gdx-facebook/wiki/10.-Support-and-Updates)
 
 
 ### Some notes for GWT
